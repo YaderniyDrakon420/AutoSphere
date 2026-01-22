@@ -1,0 +1,133 @@
+.about-container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 40px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333333;
+  line-height: 1.7;
+}
+
+/* Главный заголовок */
+.about-container h1 {
+  font-size: 2.4rem;
+  color: #1976d2;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* Подзаголовки секций */
+.about-container h2 {
+  font-size: 1.8rem;
+  color: #0d47a1;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #1976d2;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* Параграфы */
+.about-container p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+/* Списки */
+.about-container ul {
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+
+.about-container ul li {
+  margin-bottom: 10px;
+  list-style-type: disc;
+}
+
+/* Цитаты */
+.about-container blockquote {
+  border-left: 4px solid #1976d2;
+  padding-left: 20px;
+  font-style: italic;
+  color: #555555;
+  margin: 20px 0;
+  background-color: #f0f4f8;
+  border-radius: 5px;
+}
+
+/* Контейнер всей страницы About */
+.about-page {
+  display: flex;
+  justify-content: flex-start; /* блок слева, кнопка справа */
+  align-items: flex-start;
+  max-width: 900px;
+  margin: 50px auto;
+  gap: 20px; /* расстояние между блоком и кнопкой */
+  position: relative;
+}
+
+/* Основной блок About */
+.about-container {
+  flex: 1; /* занимает доступное место */
+  padding: 40px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333333;
+  line-height: 1.7;
+}
+
+/* Кнопка “Назад” рядом с блоком */
+/* Кнопка “Назад” рядом с блоком */
+.about-page .back-btn {
+  background: #ffffff;
+  color: #1976d2;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 12px 24px;
+  border: 2px solid #1976d2;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin-top: 0;
+  margin-left: auto; /* кнопка "отталкивается" вправо */
+}
+
+
+
+.about-page .back-btn:hover {
+  background: #1976d2;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transform: translateY(-2px);
+}
+
+.about-page .back-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Адаптив для мобильных */
+@media (max-width: 768px) {
+  .about-container {
+    padding: 20px;
+    margin: 20px auto;
+  }
+
+  .about-container h1 {
+    font-size: 2rem;
+  }
+
+  .about-container h2 {
+    font-size: 1.5rem;
+  }
+
+  .about-container p,
+  .about-container ul li {
+    font-size: 1rem;
+  }
+}

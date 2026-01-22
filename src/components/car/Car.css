@@ -1,0 +1,127 @@
+.car-card {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+  display: flex;
+  flex-direction: column;
+}
+
+.car-img {
+  width: 100%;
+  max-width: 600px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  margin: 0 auto;
+}
+
+.car-info {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.car-title {
+  font-size: 30px;
+  color: #222;
+  margin: 0;
+}
+
+.car-specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.car-specs p {
+  padding: 8px 12px;
+  background: #f2f2f2;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #444;
+  margin: 0;
+}
+
+.inStock {
+  background: #d4edda;
+  color: #1e7e34;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.outStock {
+  background: #f8d7da;
+  color: #a71d2a;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.car-description {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Контейнер страницы */
+.car-page {
+  position: relative;
+  padding: 40px 24px 60px 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Кнопка "Назад" в правом верхнем углу */
+.back-btn {
+  position: absolute;
+  top: 70px;
+  right: 1px;
+  background: #fff;
+  color: #1e90ff;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px 20px;
+  border: 2px solid #1e90ff;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s;
+  z-index: 10;
+}
+
+.back-btn:hover {
+  background: #1e90ff;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transform: translateY(-2px);
+}
+
+.back-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+
+.car-price {
+  font-size: 26px;
+  font-weight: bold;
+  color: #1e90ff;
+}
+
+button {
+  margin-top: 20px;
+  width: 200px;
+  padding: 14px 0;
+  background: #1e90ff;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #ccc;
+}
